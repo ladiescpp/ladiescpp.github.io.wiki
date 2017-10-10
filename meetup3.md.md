@@ -2,6 +2,9 @@
 
 "Introducing the world of Competitive Programming" to experienced female engineers and young female students.
 
+## 概要
+LT、みんなで数問説いてみる、2~3人チームでARC/ABCを実際に解いてみるとかします。 (ここの文章を良い感じにする)
+
 ## Time schedule 
 
 LTテーマ: 競技プログラミングの楽しさ・コツ・どんなことに役に立つか等、競技をあまりやったことのない方向けにお話をしてくださる方を募集しています
@@ -35,6 +38,8 @@ LTテーマ: 競技プログラミングの楽しさ・コツ・どんなこと�
 - Java
 - Python
 - Ruby
+- Haskell
+- Go
 - プログラミングをやったことがない
 
 **今まで競技プログラミングコンテストに参加したことがありますか？**  
