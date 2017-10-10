@@ -44,7 +44,7 @@ Listen to some experienced competitive programmers and try some beginner level q
 |13:30|Creating teams and Deciding Team Mentors|
 |13:50|Training Time with Mentors and Team Mates|
 |14:30|And, your time starts now....(Contest Session)|
-|16:00|Results + Some Great Prizzes|
+|16:00|Results + Some Great Prizes|
 |16:30|Closing talks|@cocodrips and @scitamehtam|
 
 
