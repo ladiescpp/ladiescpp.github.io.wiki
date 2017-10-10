@@ -1,9 +1,12 @@
-# Introducing the world of Competitive Programming
+# Welcome to the world of Competitive Programming
 
-"Introducing the world of Competitive Programming" to experienced female engineers and young female students.
+"Introducing Competitive Programming" to experienced female engineers and young female students.
 
 ## 概要
 LT、みんなで数問説いてみる、2~3人チームでARC/ABCを実際に解いてみるとかします。 (ここの文章を良い感じにする)
+
+## Overview
+Listen to some experienced competitive programmers and try some beginner level questions within a team of 2 to 3 people.
 
 ## Time schedule 
 
@@ -25,6 +28,23 @@ LT、みんなで数問説いてみる、2~3人チームでARC/ABCを実際に�
 |14:30|Contest challenge(team)|
 |16:00|結果発表|
 |16:30|おわり|
+
+||Content|
+|:--|:--|
+|11:00|Opening||
+|11:10|What's competitive programming?|@cocodrips|
+|11:30|Where to start? + Great Resources|@scitamehtam|
+|11:40|LT2|
+|11:50|LT3|
+|12:00|LT4|
+|12:10|LT5|
+|12:20|LT6|
+|11:30|LT7|
+|12:40|break|
+|13:30|Creating teams|
+|13:50|Let's try it together|
+|15:00||
+|16:30|Closing|
 
 ## LT募集
 
