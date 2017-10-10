@@ -22,11 +22,9 @@ LT、みんなで数問説いてみる、2~3人チームでARC/ABCを実際に�
 |12:40|break|
 |13:30|team building|
 |13:50|Let's training|
-|15:00||
+|14:30|Contest challenge(team)|
+|16:00|結果発表|
 |16:30|おわり|
-
-## 
-- 2~3名でチームを作ります
 
 ## LT募集
 
