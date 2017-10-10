@@ -1,3 +1,7 @@
+# Introducing the world of Competitive Programming
+
+"Introducing the world of Competitive Programming" to experienced female engineers and young female students.
+
 ## Time schedule 
 
 ||内容|
