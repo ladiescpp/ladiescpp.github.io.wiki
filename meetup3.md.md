@@ -23,9 +23,9 @@ Listen to some experienced competitive programmers and try some beginner level q
 |12:20|LT6|
 |11:30|LT7|
 |12:40|break|
-|13:30|team building|
-|13:50|Let's training|
-|14:30|Contest challenge(team)|
+|13:30|Creating teams and Deciding Team Mentors|
+|13:50|Training Time|
+|14:30|And, your time starts now....(Contest Session)|
 |16:00|結果発表|
 |16:30|おわり|
 
@@ -41,14 +41,20 @@ Listen to some experienced competitive programmers and try some beginner level q
 |12:20|LT6|
 |11:30|LT7|
 |12:40|break|
-|13:30|Creating teams|
-|13:50|Let's try it together|
-|15:00||
-|16:30|Closing|
+|13:30|Creating teams and Deciding Team Mentors|
+|13:50|Training Time with Mentors and Team Mates|
+|14:30|And, your time starts now....(Contest Session)|
+|16:00|Results + Some Great Prizzes|
+|16:30|Closing talks|@cocodrips and @scitamehtam|
+
 
 ## LT募集
 
 LTテーマ: 競技プログラミングの楽しさ・コツ・どんなことに役に立つか等、競技をあまりやったことのない方向けにお話をしてくださる方を募集しています
+
+## Inviting Speakers 
+
+LT Topic: Talks about the joy, challenges, applications of Competitive Programming to encourage more and more women to enter this world. 
 
 ## アンケート
 
@@ -67,3 +73,23 @@ LTテーマ: 競技プログラミングの楽しさ・コツ・どんなこと�
 - 競技プログラミングが初耳 / しってはいるけど参加したことはない
 - 1~4回だけ参加したことがある
 - 5回以上参加したことがある
+
+## Questionnaire
+
+In order to create teams, we need the following information: 
+
+**In which of the following programming languages, you can write a simple program (involving conditional sentences, loops)? Check all that apply.**
+- C / C++
+- Java
+- Python
+- Ruby
+- Haskell
+- Go
+- Javascript
+- Haven't programmed yet 
+
+**How many times have you participated in competitive programming contests?**  
+- No knowledge of competitive programming/ Have some knowledge, but haven't tried yet
+- Have tried less than 4 times
+- Have tried more than 4 times 
+
